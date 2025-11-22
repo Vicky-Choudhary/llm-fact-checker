@@ -1,0 +1,14 @@
+aiohttp == 3.11.10
+asyncio == 3.4.3 
+python-dotenv == 0.21.0
+elasticsearch == 8.16.0
+azure-core == 1.32.0
+azure-ai-formrecognizer == 3.3.3
+fastapi == 0.115.6
+pydantic == 2.10.3
+uvicorn == 0.32.1
+langchain-elasticsearch == 0.3.0
+openai == 1.57.0
+requests == 2.32.3
+langchain-text-splitters==0.3.4
+spacy==3.7.5

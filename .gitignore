@@ -1,0 +1,41 @@
+# Python (FastAPI)
+*.pyc
+*.pyo
+*.pyd
+__pycache__/
+*.env
+.env
+venv/
+myvenv/
+myenv/
+env/
+.venv/
+ENV/
+*.egg-info/
+*.egg
+*.log
+*.cache
+.cache/
+.ipynb_checkpoints/
+*.sqlite3
+db.sqlite3
+.pytest_cache/
+
+backend/log/
+backend/LOGS/
+backend/myvenv/
+backend/myenv/
+backend/venv_qa/
+frontend/my_env/
+frontend/frontend_venv/
+frontend/myvenv
+frontend/myenv
+
+# IDE/Editor
+.idea/
+.vscode/
+*.swp
+
+# OS-specific
+.DS_Store
+Thumbs.db
